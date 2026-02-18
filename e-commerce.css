@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+.container {
+    border: 2px solid black;
+    background-color: white;
+    width: 50%;
+    text-align: center;}
+
+    .header {
+    background-color:pink;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    padding: 10px ;
+    font-size: 24px;
+}
+.card {
+    background-color: white;
+    border: 1px solid black;
+    margin: 20px auto;
+    padding: 10px;
+    width: 300px;
+    text-align: left;
+}
+.prname {
+    margin-top: 5px;
+    font-weight: bold;
+}
+.desc {
+    font-size: 13px;
+    margin-top: 5px;
+    color: black;
+    margin-bottom: 8px;
+}
+.orgnlprice {
+    margin-top: 5px;
+    text-decoration: line-through;
+    color: black;
+    font-size: 13px;
+}
+.saleprice {
+    margin: 5px 6px 2px ;
+    font-weight: bold;
+    color: green;
+}
+.button {
+    margin-top: 7px;
+    background-color: green;
+    width: 100%;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+   
+}
+
